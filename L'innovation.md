@@ -13,6 +13,10 @@ La façon de percevoir sa vie professionnelle a profondément changé ces derni�
 
 Ces nouveaux arrivant ([la génération Z](https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ration_Z)) doivent faire face à un chômage de masse. Ils font preuve de défiance vis à vis de "l'ancien système" qui ne leur permet pas de trouver du travail. Ce sont eux qui vont devoir inventer les solutions de demain : ils ne doivent donc pas être accompagnés avec les solutions d'hier[4]. Sans oublier les séniors qui sont eux aussi éjectés allégrement du monde du travail alors qu'ils ont de l'expérience et des idées.
 
+Il est évident que ces changements sont des éléments déterminants pour les structures d'accompagnement. C'est maintenant qu'elles doivent prendre le virage de l'accompagnement de ces nouveaux créateurs, qui veulent avant tout créer une vie pleine de sens, en utilisant l'entreprise comme moyen de développement personnel, de vivre dignement et non comme fin en soi.
+
+Par exemple, l'économie collaborative s'est basée sur la disruption, le côté anti-institutionnel, précaire et très souple. Il y a de grandes chance que si un cahier des charges de l'innovation collaborative est mis en place un jour, il soit déjà obsolète 6 mois après car l'économie collaborative évolue à une vitesse incroyable par rapport à toutes les autres économies. Plus que des comités d'évaluation ou des structures d'accompagnement formalisés, il est indispensable d'avoir un lieu, un espace où les personnes qui font ce nouveau monde puissent tester ces nouveaux concepts.
+
 [1]: http://www.20minutes.fr/societe/1648535-20150709-travail-52-jeunes-estiment-fonctionnement-entreprises-adapte-generation
 [2]: http://www.lemonde.fr/emploi/article/2015/06/04/comment-les-digital-natives-vont-forcer-l-entreprise-a-bouger_4647685_1698637.html
 [3]: http://www.express.be/business/fr/hr/6-metiers-sur-dix-exerces-en-2030-nexistent-pas-encore-a-lheure-actuelle/215248.htm
