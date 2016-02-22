@@ -18,4 +18,5 @@ Le Mans a beaucoup d'atouts pour se placer comme véritable acteur de ces évolu
 
 ## idées à préciser
 * Jardin urbain ?
-* Quelque chose d'important serait des horaires d'ouverture très large ( avec pass ? ) l'aménagement temporel est à mon sens tout aussi important que l'aménagement spatial. 
+* Quelque chose d'important serait des horaires d'ouverture très large ( avec pass ? ) l'aménagement temporel est à mon sens tout aussi important que l'aménagement spatial.
+* Permettre la création de VPN bien isolés du reste (pour ceux qui veulent bosser en reclus) 
