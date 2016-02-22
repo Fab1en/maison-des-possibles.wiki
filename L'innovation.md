@@ -11,6 +11,9 @@ Utiliser la diversité des personnalités présentes dans un tel lieu permet de 
 ## Arguments
 La façon de percevoir sa vie professionnelle a profondément changé ces dernières années. Un sondage datant de septembre 2015<sup>[1]</sup> dévoilait que "52% des jeunes estiment que le fonctionnement des entreprises n'est pas adapté à leur génération". 70% des "millenials" (vingtenaires nés avec internet) ne s'identifient pas au modèle traditionnel de l'entreprise et se verraient plutôt travailler à leur compte<sup>[2]</sup>, 65% des métiers de 2030 n'existent pas encore<sup>[3]</sup>.
 
+Ces nouveaux arrivant ([la génération Z](https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ration_Z)) doivent faire face à un chômage de masse. Ils font preuve de défiance vis à vis de "l'ancien système" qui ne leur permet pas de trouver du travail. Ce sont eux qui vont devoir inventer les solutions de demain : ils ne doivent donc pas être accompagnés avec les solutions d'hier[4]. Sans oublier les séniors qui sont eux aussi éjectés allégrement du monde du travail alors qu'ils ont de l'expérience et des idées.
+
 [1]: http://www.20minutes.fr/societe/1648535-20150709-travail-52-jeunes-estiment-fonctionnement-entreprises-adapte-generation
 [2]: http://www.lemonde.fr/emploi/article/2015/06/04/comment-les-digital-natives-vont-forcer-l-entreprise-a-bouger_4647685_1698637.html
 [3]: http://www.express.be/business/fr/hr/6-metiers-sur-dix-exerces-en-2030-nexistent-pas-encore-a-lheure-actuelle/215248.htm
+[4]: https://www.youtube.com/watch?v=gkdvEg1kwnY
