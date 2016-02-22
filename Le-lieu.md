@@ -8,6 +8,7 @@ Notre proposition consiste donc en un lieu
 * qui permettre **la vie au quotidien** : café, petit-dej, déjeuner, ...
 * qui soit **assez grand** pour accueillir un maximum d'utilisateurs potentiels : HAUM, Startup Elements, Linux Maine, les Petits Débrouillards, atelier d'auto-réparation de Cyclamaine, La Ruche Qui dit Oui, ... (voir la page [[Avec qui ?]])
 * qui soit un **lieu ressource** d'information et de formation : atelier d'initiation à l'usage d'internet, install-party de distributions Linux, formations développeur, conférences, ...
-* qui dispose d'un accès internet de première classe
+* qui dispose d'un **accès internet** de première classe
+* qui soit situé à un **emplacement stratégique** (carrefour, passage)
 
 Au lieu de tout penser et tout financer en amont, prenons le problème à l'envers. Trouvons un lieu, et voyons ce que les intéressés peuvent en faire et comment. Au lieu de décréter l'innovation, favorisons la.
