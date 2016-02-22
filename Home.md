@@ -9,19 +9,14 @@ Difficile de trouver un nom pour un tel lieu. Les propositions sont disponible [
 # Résumé
 La base de tout projet, de toute réalisation, c'est une rencontre. Une rencontre avec une idée, une personne, un lieu, peu importe. La clé est donc de **favoriser les rencontres** de publics et de projets hétérogènes au sein d'un même lieu : c'est l'ambition de XXX. L'ambition est de créer un lieu de référence pour les personnes souhaitant mettre en place des projets sur Le Mans. Peu importe la nature du projet : numérique, industriel, artistique, agricole, ou tout cela à la fois. **Nous ne savons pas de quoi l'innovation de demain sera faite** : donnons-lui toutes les chances de se développer en mettant en place un terreau favorable pour qu'elle pousse.
 
-La **communauté** jouera un rôle fondamental dans la mise en place de ce terreau. Pour attirer cette communauté, XXX doit être un lieu accueillant qui ressemble aux personnes qui l'occupent. Le lieu doit avoir une âme et idéalement être ancré dans l'histoire locale.
+La **communauté** jouera un rôle fondamental dans la mise en place de ce terreau. Pour attirer cette communauté, XXX devra être un **lieu** accueillant qui ressemble aux personnes qui l'occupent. Le lieu doit avoir une âme et idéalement être ancré dans l'histoire locale.
 
 **L'innovation ne se décrète pas, elle se favorise.**
 
-Lieu qui favorise l'innovation
-Qui se projette dans le futur
-axé sur les besoins
-porteurs de projets ayant un impact positif dans la société => J'ai peur que ça soit trop subjectif. Comment définit-on cet « impact positif » ?
-
 Les piliers :
 
-1. Communauté
-2. Lieu
-3. L'innovation
+1. [[La communauté]]
+2. [[Le lieu]]
+3. [[L'innovation]]
 
 
