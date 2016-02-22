@@ -17,7 +17,12 @@ Il est évident que ces changements sont des éléments déterminants pour les s
 
 Par exemple, l'économie collaborative s'est basée sur la disruption, le côté anti-institutionnel, précaire et très souple. Il y a de grandes chance que si un cahier des charges de l'innovation collaborative est mis en place un jour, il soit déjà obsolète 6 mois après car l'économie collaborative évolue à une vitesse incroyable par rapport à toutes les autres économies. Plus que des comités d'évaluation ou des structures d'accompagnement formalisés, il est indispensable d'avoir un lieu, un espace où les personnes qui font ce nouveau monde puissent tester ces nouveaux concepts.
 
+Nous ne sommes plus dans un paradigme capitaliste où l'entrepreneur a besoin de capital à tout prix pour financer son idée, la concevoir, la développer, la designer, la produire pour finalement la vendre. Nous sommes désormais dans un paradigme entrepreneurial, totalement différent, car l'entrepreneur d'aujourd'hui peut avoir une idée, la vendre immédiatement en faisant semblant qu'elle existe (ex: Produit sur les sites de crowfunding) et si elle se vend on reprend le processus classique (finance / conception / développement / design / production / vente).
+
+Stéphane Laborde (La Théorie Relative de la monnaie [5]), explique que l'innovation ne se finance pas... On ne peut pas prévoir l'innovation, on peut juste la favoriser. Si une collectivité dit "nous allons donner 100 000 € pour créer une innovation sur la voiture électrique", aucune innovation ne sortira, car la solution n'a peut-être rien à voir, ni avec la voiture, ni avec l'énergie électrique... Il faut chercher à côté, rechercher la sérendipité ([tarte tatin](https://fr.wikipedia.org/wiki/Tarte_Tatin)) donc être libre d'aller où on veut sans œillères.
+
 [1]: http://www.20minutes.fr/societe/1648535-20150709-travail-52-jeunes-estiment-fonctionnement-entreprises-adapte-generation
 [2]: http://www.lemonde.fr/emploi/article/2015/06/04/comment-les-digital-natives-vont-forcer-l-entreprise-a-bouger_4647685_1698637.html
 [3]: http://www.express.be/business/fr/hr/6-metiers-sur-dix-exerces-en-2030-nexistent-pas-encore-a-lheure-actuelle/215248.htm
 [4]: https://www.youtube.com/watch?v=gkdvEg1kwnY
+[5]: http://wiki.creationmonetaire.info/Accueil
