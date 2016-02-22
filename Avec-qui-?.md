@@ -17,6 +17,7 @@ De multiples associations montrent leur défiance vis-à-vis de l'"ancien systè
 * [Alternatiba](http://alternatiba.eu/lemans)
 * [le Collectif pour une Terre plus Humaine](http://terrehumaine72.blog4ever.com/)
 * [Cyclamaine](http://cyclamaine.fr/)
+* [Le Silo](http://www.le-mediator.net/le-silo/)
 
 ## inspirations d'ailleurs
 * [Darwin a Bordeaux](https://www.youtube.com/watch?v=xnUGZZYYPDQ)
