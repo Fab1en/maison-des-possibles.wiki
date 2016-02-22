@@ -17,3 +17,8 @@ De multiples associations montrent leur défiance vis-à-vis de l'"ancien systè
 * [Alternatiba](http://alternatiba.eu/lemans)
 * [le Collectif pour une Terre plus Humaine](http://terrehumaine72.blog4ever.com/)
 * [Cyclamaine](http://cyclamaine.fr/)
+
+## inspirations d'ailleurs
+* [Darwin a Bordeaux](https://www.youtube.com/watch?v=xnUGZZYYPDQ)
+* [Le hackistan à Bruxelles](http://hackistan-en.strikingly.com)
+* [Les Grands Voisins](http://lesgrandsvoisins.org/residents/) : à Paris, un collectif associatif a pris place à l’hôpital Saint Vincent de Paul (désaffecté suite à une affaire compliquée). Les petits débrouillards, l'assemblée virtuelle et une quarantaine d'autres assos profitent de cet endroit pour créer un écosystème de la transition.
