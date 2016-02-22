@@ -19,4 +19,4 @@ Les piliers :
 2. [[Le lieu]]
 3. [[L'innovation]]
 
-
+Comme le disait Einstein *« La folie, c’est de faire toujours la même chose et de s’attendre à un résultat différent »*.
