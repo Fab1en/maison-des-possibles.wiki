@@ -11,4 +11,5 @@ De multiples associations montrent leur défiance vis-à-vis de l'"ancien systè
 * [le Haum](http://www.haum.org/)
 * [le Repair Café](http://repaircafe-lemans.org/)
 * [Makesense](https://www.makesense.org/fr/users/17118)
+* [La Ruche Qui dit Oui](https://laruchequiditoui.fr/fr)
 
