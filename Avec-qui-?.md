@@ -12,4 +12,5 @@ De multiples associations montrent leur défiance vis-à-vis de l'"ancien systè
 * [le Repair Café](http://repaircafe-lemans.org/)
 * [Makesense](https://www.makesense.org/fr/users/17118)
 * [La Ruche Qui dit Oui](https://laruchequiditoui.fr/fr)
-
+* [Alternatiba](http://alternatiba.eu/lemans)
+* [le Collectif pour une Terre plus Humaine](http://terrehumaine72.blog4ever.com/)
