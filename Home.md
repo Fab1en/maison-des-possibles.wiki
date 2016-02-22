@@ -1,4 +1,4 @@
-Ce wiki a pour but de fédérer les idées autour d'une proposition de tiers-lieu au Mans.
+Dans le contexte du travail actuel réalisé autour de la CICO (Cité de l'Innovation COllaborative), une partie des acteurs actuels de l'innovation mancelle s'est réunie pour exprimer la vision de l'innovation qu'ils imaginent pour leur ville. Ce wiki a pour but de fédérer les idées autour d'une proposition de tiers-lieu que l'on souhaite voir émerger au Mans.
 
 # Résumé en une phrase
 Une communauté animant un lieu en phase avec son époque et favorisant le développement de projets novateurs sur Le Mans.
