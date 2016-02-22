@@ -14,3 +14,4 @@ De multiples associations montrent leur défiance vis-à-vis de l'"ancien systè
 * [La Ruche Qui dit Oui](https://laruchequiditoui.fr/fr)
 * [Alternatiba](http://alternatiba.eu/lemans)
 * [le Collectif pour une Terre plus Humaine](http://terrehumaine72.blog4ever.com/)
+* [Cyclamaine](http://cyclamaine.fr/)
