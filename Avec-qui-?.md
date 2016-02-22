@@ -12,6 +12,8 @@ De multiples associations montrent leur défiance vis-à-vis de l'"ancien systè
 * [le Repair Café](http://repaircafe-lemans.org/)
 * [Makesense](https://www.makesense.org/fr/users/17118)
 * [La Ruche Qui dit Oui](https://laruchequiditoui.fr/fr)
+* [Linux Maine](http://linuxmaine.org/)
+* [es Petits Débrouillards](http://www.lespetitsdebrouillards-paysdelaloire.org/-72-Sarthe-.html)
 * [Alternatiba](http://alternatiba.eu/lemans)
 * [le Collectif pour une Terre plus Humaine](http://terrehumaine72.blog4ever.com/)
 * [Cyclamaine](http://cyclamaine.fr/)
