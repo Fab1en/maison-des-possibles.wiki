@@ -12,3 +12,6 @@ Notre proposition consiste donc en un lieu
 * qui soit situé à un **emplacement stratégique** (carrefour, passage)
 
 Au lieu de tout penser et tout financer en amont, prenons le problème à l'envers. Trouvons un lieu, et voyons ce que les intéressés peuvent en faire et comment. Au lieu de décréter l'innovation, favorisons la.
+
+## Arguments
+Le Mans a beaucoup d'atouts pour se placer comme véritable acteur de ces évolutions : qualité de vie, placement géographique et connectivité haut débit sont au rendez-vous, diversité culturelle et sociale. Il lui manque juste l'attractivité innovante, originale, et fun que cherchent les générations actuelles. Ce n'est pas un problème de moyens, c'est un problème d'audace et d'ambition et de compréhension de ce nouveau monde pour beaucoup d'acteurs politiques et économiques.
