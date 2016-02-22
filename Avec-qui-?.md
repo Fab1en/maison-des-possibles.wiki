@@ -1,0 +1,12 @@
+La réussite de ce lieu dépendra essentiellement du réseau tissé par et pour ses utilisateurs.
+
+## au niveau national
+* [réseau des cantines numériques](http://reseaudescantines.org/)
+
+## au niveau local
+De multiples associations montrent leur défiance vis-à-vis de l'"ancien système". Certaines sont fortement politisées, mais d'autres ne sont récupérées par aucun parti. Je pense également aux associations de quartier, aux MJC, aux lieux qui se battent pour faire vivre une certaine culture.
+* Les centres sociaux du Mans : [quartiers sud](http://www.umcs-centresocial-quartiers-sud.fr/), [sablons](http://www.umcs-centresocial-kaleidoscope.fr/), [La Grande Maison](http://www.umcs-centresocial-patis-stlazare.fr/)
+* [La ruche numérique](http://www.laruchenumerique.com/)
+* [le Haum](http://www.haum.org/)
+* [le Repair Café](http://repaircafe-lemans.org/)
+
