@@ -10,5 +10,5 @@ De multiples associations montrent leur défiance vis-à-vis de l'"ancien systè
 * [La ruche numérique](http://www.laruchenumerique.com/)
 * [le Haum](http://www.haum.org/)
 * [le Repair Café](http://repaircafe-lemans.org/)
-
+* [Makesense](https://www.makesense.org/fr/users/17118)
 
